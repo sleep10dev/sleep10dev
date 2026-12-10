@@ -26,12 +26,9 @@ Sou um desenvolvedor independente que gosta de tecnologia, programação e cria�
 
 Alguns jogos e projetos que desenvolvi por diversão e aprendizado:
 
-- 🐱 [cat-run](https://github.com/sleep10dev/cat-run)
-- 👽 [alien-flight](https://github.com/sleep10dev/alien-flight) — Um pequeno extraterrestre perdido pelo espaço.
-- 🤠 [sheriff-and-cowboy](https://github.com/sleep10dev/sheriff-and-cowboy) — Um jogo simples inspirado em polícia e ladrão.
-- 🏜️ [Dusty-Trails](https://github.com/sleep10dev/Dusty-Trails) — Um jogo feito com carinho e por diversão.
-- 🐎 [horse-run](https://github.com/sleep10dev/horse-run)
-- 🕹️ [horse-run-retro-edition](https://github.com/sleep10dev/horse-run-retro-edition)
+- 🙈 [bonzidroid](https://github.com/sleep10dev/Bonzidroid)
+- 📱 [Bdroid](https://github.com/sleep10dev/Bdroid) — Modelagem na Palma da Sua Mão
+- 💻 [Xport](https://github.com/sleep10dev/XPORT) - Camada de Compatibilidade do Xbox Serie X|S
 
 ## 🌐 Onde me encontrar
 
