@@ -28,7 +28,7 @@ Alguns jogos e projetos que desenvolvi por diversão e aprendizado:
 
 - 🙈 [bonzidroid](https://github.com/sleep10dev/Bonzidroid) - Seu Amigo Virtual, do PC Agora no Celular
 - 📱 [Bdroid](https://github.com/sleep10dev/Bdroid) — Modelagem na Palma da Sua Mão
-- 💻 [Xport](https://github.com/sleep10dev/XPORT) - Camada de Compatibilidade do Xbox Serie X|S
+
 
 ## 🌐 Onde me encontrar
 
