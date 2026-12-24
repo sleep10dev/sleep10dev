@@ -1,36 +1,48 @@
+Opa! Eu sou o sleep10dev 👋
 
-# Opa! Eu sou o sleep10dev 👋
+Desenvolvedor independente, curioso por tecnologia e apaixonado por criar projetos.
 
-Sou um desenvolvedor independente que gosta de tecnologia, programação e criação de jogos. Gosto de experimentar ideias novas, aprender coisas diferentes e transformar minhas ideias em projetos.
+Gosto de experimentar ideias, explorar diferentes tecnologias e transformar conceitos em software. Tenho um interesse especial por desenvolvimento Android, aplicações web, preservação digital e projetos experimentais.
 
-## 👨‍💻 Sobre mim
+👨‍💻 Sobre mim
 
-- 🎮 Crio jogos e projetos independentes.
-- 🌐 Tenho interesse em desenvolvimento web, principalmente com HTML.
-- 📱 Exploro o desenvolvimento Android usando Android Studio.
-- 🐧 Gosto de Linux e de conhecer sistemas e ferramentas diferentes.
-- 🤖 Utilizo inteligência artificial como apoio no desenvolvimento.
-- 🚀 Estou sempre aprendendo e colocando novas ideias em prática.
+🎮 Desenvolvo jogos e projetos independentes.
 
-## 🛠️ Tecnologias e ferramentas
+🌐 Exploro desenvolvimento web e criação de aplicações.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI">
-</p>
+📱 Desenvolvo e experimento aplicativos Android.
 
-## 🎮 Projetos
+🐧 Tenho interesse em Linux, sistemas operacionais e ferramentas alternativas.
 
-Alguns jogos e projetos que desenvolvi por diversão e aprendizado:
+🤖 Utilizo inteligência artificial como ferramenta de apoio ao desenvolvimento.
 
-- 🙈 [bonzidroid](https://github.com/sleep10dev/Bonzidroid) - Seu Amigo Virtual, do PC Agora no Celular
-- 📱 [Bdroid](https://github.com/sleep10dev/Bdroid) — Modelagem na Palma da Sua Mão
+🕹️ Gosto de reconstruir experiências digitais e trazer projetos clássicos para tecnologias atuais.
 
+🚀 Estou sempre experimentando ideias e aprendendo coisas novas.
 
-## 🌐 Onde me encontrar
+🛠️ Tecnologias e ferramentas
+
+<p align="left">   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> </p>
+
+🚀 Projetos em destaque
+
+📱 Aplicativos e ferramentas
+
+🙈 Bonzidroid — Seu amigo virtual do PC, agora no celular. Uma recriação do clássico BonziBuddy para Android.
+
+🧊 Bdroid — Modelagem 3D na palma da sua mão. Um projeto experimental que explora ferramentas de modelagem 3D no Android.
+
+🕹️ Preservação digital
+
+Projetos dedicados a reconstruir portais clássicos de jogos e preservar experiências da internet.
+
+🎮 Friv Classic Reborn — Revivendo a experiência clássica do Friv.
+
+🕹️ Click Jogos Reborn — Uma reconstrução do clássico portal Click Jogos.
+
+🎯 Jogalo Reborn — Preservando a experiência do antigo portal Jogalo.
+
+🌐 Onde me encontrar
 
 <p align="left">
   <a href="https://www.youtube.com/results?search_query=Sleepalony">
@@ -41,8 +53,6 @@ Alguns jogos e projetos que desenvolvi por diversão e aprendizado:
   </a>
   <img src="https://img.shields.io/badge/Discord-void__avernus-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
 </p>
-
----
 
 <p align="center">
   <i>"Transformando ideias em projetos, um código de cada vez."</i>
