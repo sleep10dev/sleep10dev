@@ -1,10 +1,10 @@
-Opa! Eu sou o sleep10dev 👋
+# Opa! Eu sou o sleep10dev 👋
 
 Desenvolvedor independente, curioso por tecnologia e apaixonado por criar projetos.
 
 Gosto de experimentar ideias, explorar diferentes tecnologias e transformar conceitos em software. Tenho um interesse especial por desenvolvimento Android, aplicações web, preservação digital e projetos experimentais.
 
-👨‍💻 Sobre mim
+# 👨‍💻 Sobre mim
 
 🎮 Desenvolvo jogos e projetos independentes.
 
@@ -20,11 +20,11 @@ Gosto de experimentar ideias, explorar diferentes tecnologias e transformar conc
 
 🚀 Estou sempre experimentando ideias e aprendendo coisas novas.
 
-🛠️ Tecnologias e ferramentas
+# 🛠️ Tecnologias e ferramentas
 
 <p align="left">   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> </p>
 
-🚀 Projetos em destaque
+# 🚀 Projetos em destaque
 
 📱 Aplicativos e ferramentas
 
@@ -32,7 +32,7 @@ Gosto de experimentar ideias, explorar diferentes tecnologias e transformar conc
 
 🧊 Bdroid — Modelagem 3D na palma da sua mão. Um projeto experimental que explora ferramentas de modelagem 3D no Android.
 
-🕹️ Preservação digital
+# 🕹️ Preservação digital
 
 Projetos dedicados a reconstruir portais clássicos de jogos e preservar experiências da internet.
 
@@ -42,7 +42,7 @@ Projetos dedicados a reconstruir portais clássicos de jogos e preservar experi�
 
 🎯 Jogalo Reborn — Preservando a experiência do antigo portal Jogalo.
 
-🌐 Onde me encontrar
+# 🌐 Onde me encontrar
 
 <p align="left">
   <a href="https://www.youtube.com/results?search_query=Sleepalony">
